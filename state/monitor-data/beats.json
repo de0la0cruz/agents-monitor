@@ -1,0 +1,6 @@
+{
+  "schema": "heartbeat-monitor/beats@2",
+  "example": false,
+  "generatedAt": null,
+  "beats": []
+}
