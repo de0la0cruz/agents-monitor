@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.bak
+*.bak*
+*.tmp.*
+.monitor.lock
+state/memory/
+state/dispatch/
+state/beats/
+node_modules/
