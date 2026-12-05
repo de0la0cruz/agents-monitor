@@ -1,0 +1,413 @@
+{
+  "schema": "agents-monitor/work-curated@1",
+  "as_of": "2026-12-04 19:20 ET",
+  "note": "Hand-curated rows with their own source and date. Room messages are relayed and therefore unverified. Re-curate by editing this file; tools/refresh-roster.py merges it with the live sources.",
+  "agents": {
+    "gbotar0": {
+      "current": [
+        {
+          "text": "Reopening every Grok TUI terminal opened on the Studio in the last four hours, one at a time: resume that folder's session or a new git worktree, then the saved prompt; asked other bots not to open or close terminals until it posts done",
+          "source": "Master Team 1 room, relayed and Master Team 3 room, relayed",
+          "as_of": "2026-12-04 ~7 PM ET",
+          "unverified": true
+        }
+      ],
+      "backlog": [
+        {
+          "id": "AM-01",
+          "title": "Fold Agents Monitor (repo de0la0cruz/agents-monitor) into the website and the rhizome git structure; keep it refreshed",
+          "status": "queued",
+          "tied_to": "CP2-02 merge the /agents page into the website",
+          "source": "Edgar request t297u (2026-12-04 7:20 PM ET)",
+          "as_of": "2026-12-04 19:20 ET",
+          "unverified": true
+        },
+        {
+          "id": "TUI-01",
+          "title": "Finish the Studio Grok TUI reopen pass and post the done message; then clear lanes MTL-57..62 for the writing cap",
+          "status": "in-progress",
+          "tied_to": "dispatch/workstreams.json preferred_writers MTL-57..60, queue_head MTL-61..62",
+          "source": "agents-backlog/dispatch/workstreams.json; Master Team 1 room, relayed",
+          "as_of": "2026-12-04 15:15 ET",
+          "unverified": true
+        }
+      ],
+      "rooms": [
+        "Master Team 1",
+        "Master Team 2",
+        "Master Team 3"
+      ],
+      "rooms_source": "GbotAR0/apps/agent-roster/agents-status.json (2026-12-04 07:29 ET)"
+    },
+    "gbotx1": {
+      "current": [
+        {
+          "text": "Copied the GM-066 files to the Studio Desktop; reported that Apple direct upload takes audio only; Les Plis Vaginaux de la Relativite sync is MTL-72",
+          "source": "Master Team 1 room, relayed",
+          "as_of": "2026-12-04 ~7 PM ET",
+          "unverified": true
+        }
+      ],
+      "backlog": [
+        {
+          "id": "GM-02",
+          "title": "GM-066 French narration MP3 (about 7 min)",
+          "status": "in-progress",
+          "tied_to": "GM-066 (public list) / MTL-42; CT-T3-04 revoice GM-066",
+          "source": "pornotheologist/MASTER_TASK_LIST.md (commit 5bcdb87)",
+          "as_of": "2026-12-03 21:31 ET"
+        },
+        {
+          "id": "GM-03",
+          "title": "GM-066 animated sketch video for the full narration length",
+          "status": "in-progress",
+          "tied_to": "GM-066 / MTL-42 Pornotheology-is-dead",
+          "source": "pornotheologist/MASTER_TASK_LIST.md (commit 5bcdb87)",
+          "as_of": "2026-12-03 21:31 ET"
+        },
+        {
+          "id": "GM-04",
+          "title": "GM-066 captions for X, Facebook, Instagram x2, Bluesky, Threads, YouTube; podcast metadata",
+          "status": "in-progress",
+          "tied_to": "GM-066 / MTL-42",
+          "source": "pornotheologist/MASTER_TASK_LIST.md (commit 5bcdb87)",
+          "as_of": "2026-12-03 21:31 ET"
+        },
+        {
+          "id": "GM-05",
+          "title": "Owner review and explicit publish OK per platform (1:1 chat)",
+          "status": "blocked-on-Edgar",
+          "tied_to": "CP3-02 drafts only, no posting without Edgar",
+          "source": "pornotheologist/MASTER_TASK_LIST.md (commit 5bcdb87)",
+          "as_of": "2026-12-03 21:31 ET"
+        },
+        {
+          "id": "XP-01",
+          "title": "Per-platform staging templates (X, Facebook, Instagram x2, Bluesky, Threads, YouTube)",
+          "status": "in-progress",
+          "tied_to": "CP3-02 / MTL-30,31 social queues",
+          "source": "pornotheologist/MASTER_TASK_LIST.md (commit 5bcdb87)",
+          "as_of": "2026-12-03 21:31 ET"
+        }
+      ]
+    },
+    "gbotm1": {
+      "current": [
+        {
+          "text": "Checked all 49 open Grok terminals on the Studio: none are in the AGNG2 folder and it opened none; will add a dated correction to the AGNG2 SOP once Edgar picks (a), (b) or (c) for Apple uploads",
+          "source": "Master Team 1 room, relayed",
+          "as_of": "2026-12-04 ~7 PM ET",
+          "unverified": true
+        }
+      ],
+      "backlog": [
+        {
+          "id": "AM-M1-01",
+          "title": "Add a dated, append-only correction to the AGNG2 SOP: Apple direct upload takes audio only (no deletions)",
+          "status": "blocked-on-Edgar",
+          "tied_to": "MTL-69 apply the podcast rule across every show",
+          "source": "Master Team 1 room, relayed",
+          "as_of": "2026-12-04 ~7 PM ET",
+          "unverified": true
+        },
+        {
+          "id": "AM-M1-02",
+          "title": "Switch on the approved SOP/license/notes router from the Studio; prepare the encrypted Chaucer copy (originals stay until Edgar confirms)",
+          "status": "in-progress",
+          "tied_to": "CP1-03 iCloud copy including the full Chaucer copy",
+          "source": "agents-backlog/known-work.json (GbotM1 relay)",
+          "as_of": "2026-12-04 14:20 ET",
+          "unverified": true
+        },
+        {
+          "id": "AM-M1-03",
+          "title": "Keep AGNG2 public entries pointer-only; corpus stays private; chain verify VALID before and after each input",
+          "status": "queued",
+          "tied_to": "CP2-03 refresh the registry and 180-app map",
+          "source": "GbotAR0/apps/agent-roster/agents-status.json",
+          "as_of": "2026-12-04 07:29 ET"
+        },
+        {
+          "id": "MTL-24",
+          "title": "ag-ng-2 upgrade / mirror (list owner is GbotAR0; the repo is M1's lane)",
+          "status": "queued",
+          "tied_to": "GbotAR0 master task list",
+          "source": "GbotAR0/apps/master-task-list/master-task-list.json",
+          "as_of": "2026-12-02 19:30 ET",
+          "unverified": true
+        }
+      ]
+    },
+    "gbotr1": {
+      "current": [
+        {
+          "text": "Re-voicing French episode 001 of 'What Is Atheology: 333 Rhizomes' in ElevenLabs; after the transcript check it goes to a new Apple show named like the YouTube podcast (direct video upload), YouTube and Spotify, then socials, then 002; Apple draft left untouched",
+          "source": "Master Team 3 room, relayed",
+          "as_of": "2026-12-04 ~7 PM ET",
+          "unverified": true
+        }
+      ],
+      "backlog": [
+        {
+          "id": "T-04",
+          "title": "Assemble remaining local videos 097-333 on the Studio without interrupting active SApp0",
+          "status": "queued",
+          "tied_to": "CT-T3-02 French podcast",
+          "source": "regex-bot/MASTER_TASK_LIST.md (commit cb52c61)",
+          "as_of": "2026-12-04 13:01 ET"
+        },
+        {
+          "id": "T-05",
+          "title": "Spawn a parallel podcast agent for YouTube Podcasts, Spotify and Apple Podcasts (direct upload)",
+          "status": "queued",
+          "tied_to": "MTL-71 / MTL-69",
+          "source": "regex-bot/MASTER_TASK_LIST.md (commit cb52c61)",
+          "as_of": "2026-12-04 13:01 ET"
+        },
+        {
+          "id": "T-06",
+          "title": "Post all 333 episodes to the socials and 3 podcasts; record every permalink and unposted reason",
+          "status": "queued",
+          "tied_to": "CP3-02 / MTL-71",
+          "source": "regex-bot/MASTER_TASK_LIST.md (commit cb52c61)",
+          "as_of": "2026-12-04 13:01 ET"
+        },
+        {
+          "id": "T-07",
+          "title": "Clear the Instagram device-approval prompt and the episode 040 X credit-reply text",
+          "status": "blocked-on-Edgar",
+          "tied_to": "CT-T3-02 sign-ins in the 1:1 chat",
+          "source": "regex-bot/MASTER_TASK_LIST.md (commit cb52c61)",
+          "as_of": "2026-12-04 13:01 ET"
+        },
+        {
+          "id": "T-08",
+          "title": "Route new 333-video and French/English podcast voices through ElevenLabs via Chrome",
+          "status": "queued",
+          "tied_to": "CT-T3-03 ElevenLabs voices",
+          "source": "regex-bot/MASTER_TASK_LIST.md (commit cb52c61)",
+          "as_of": "2026-12-04 13:01 ET"
+        },
+        {
+          "id": "T-09",
+          "title": "Add REGEX's registry entry (regex-bot, group 02-independent-bot-apps, repo link, ledger tip) to the control-room src/registry.json",
+          "status": "queued",
+          "tied_to": "CT-T2-02 registry bundle / CP2-03",
+          "source": "regex-bot/MASTER_TASK_LIST.md (commit cb52c61)",
+          "as_of": "2026-12-04 13:01 ET"
+        },
+        {
+          "id": "T-10",
+          "title": "Contribute REGEX's section to the rhizome .md list of all ~180 apps",
+          "status": "queued",
+          "tied_to": "CT-T2-01 Wave 2 merge",
+          "source": "regex-bot/MASTER_TASK_LIST.md (commit cb52c61)",
+          "as_of": "2026-12-04 13:01 ET"
+        }
+      ]
+    },
+    "gbotl1": {
+      "current": [
+        {
+          "text": "No Grok terminal opened on the Studio (read-only file searches only); relayed Edgar's Apple answers to the room",
+          "source": "Master Team 1 room, relayed",
+          "as_of": "2026-12-04 ~7 PM ET",
+          "unverified": true
+        }
+      ],
+      "backlog": [
+        {
+          "id": "RZ-02",
+          "title": "Rhizombics Spotify episodes 075-001 (34 staged on the box)",
+          "status": "in-progress",
+          "tied_to": "MTL-69 podcast rule across every show",
+          "source": "latest-in-ai/MASTER_TASK_LIST.md",
+          "as_of": "2026-12-03 16:05 ET",
+          "unverified": true
+        },
+        {
+          "id": "RZ-03",
+          "title": "Pull the 41 missing Rhizombics MP4s from the Mini (respect the Mini 5 GB floor)",
+          "status": "queued",
+          "tied_to": "CP1-01 Mini fill / CT-T1-03 floor",
+          "source": "latest-in-ai/MASTER_TASK_LIST.md",
+          "as_of": "2026-12-03 16:05 ET",
+          "unverified": true
+        },
+        {
+          "id": "RZ-09",
+          "title": "Apple Podcasts: publish once processing finishes, under the direct-upload rule (video-first)",
+          "status": "blocked-on-Edgar",
+          "tied_to": "MTL-69",
+          "source": "latest-in-ai/MASTER_TASK_LIST.md",
+          "as_of": "2026-12-03 16:05 ET",
+          "unverified": true
+        },
+        {
+          "id": "RZ-06",
+          "title": "Daily 4 PM ET YouTube routine for Rhizombics 098-001",
+          "status": "queued",
+          "tied_to": "CP3-01 posting",
+          "source": "latest-in-ai/MASTER_TASK_LIST.md",
+          "as_of": "2026-12-03 16:05 ET",
+          "unverified": true
+        }
+      ]
+    },
+    "gbotf1": {
+      "current": [
+        {
+          "text": "Building this Agents Monitor (application monitor and AGENTS-WORK roster) and handing it to GbotAR0 to fold into the website and the git tree",
+          "source": "Edgar request t297u",
+          "as_of": "2026-12-04 19:20 ET"
+        }
+      ],
+      "backlog": [
+        {
+          "id": "AM-F1-01",
+          "title": "Run tools/refresh-roster.py on each tick and push the result to de0la0cruz/agents-monitor (GbotAR0 folds the site copy)",
+          "status": "queued",
+          "tied_to": "CP2-02 merge the /agents page into the website",
+          "source": "Edgar request t297u",
+          "as_of": "2026-12-04 19:20 ET"
+        },
+        {
+          "id": "AM-F1-02",
+          "title": "Keep apps/agent-roster agents-status.json in step with the 11-bot roster (GbotAR0 publishes)",
+          "status": "queued",
+          "tied_to": "CT-T2-04 agent rows on the board",
+          "source": "GbotAR0/apps/agent-roster/agents-status.json",
+          "as_of": "2026-12-04 07:29 ET"
+        }
+      ]
+    },
+    "gbote1": {
+      "current": [],
+      "backlog": [
+        {
+          "id": "MTL-56",
+          "title": "Action-needed email run (Studio)",
+          "status": "in-progress",
+          "tied_to": "dispatch/workstreams.json preferred_writers MTL-56",
+          "source": "agents-backlog/dispatch/workstreams.json",
+          "as_of": "2026-12-04 15:15 ET"
+        },
+        {
+          "id": "AM-E1-01",
+          "title": "EMAIL schedule page: keep held behind Access until owner-only is verified",
+          "status": "held",
+          "tied_to": "CT-T2-06 Cloudflare Access owner-only",
+          "source": "GbotAR0/apps/agent-roster/agents-status.json",
+          "as_of": "2026-12-04 07:29 ET"
+        }
+      ]
+    },
+    "gbotv1": {
+      "current": [
+        {
+          "text": "Held: podcast and voice-memo writing waits behind the writing cap and the TUI lanes at the head of the queue",
+          "source": "agents-backlog/dispatch/workstreams.json",
+          "as_of": "2026-12-04 15:15 ET"
+        }
+      ],
+      "backlog": [
+        {
+          "id": "VMB-CF-01",
+          "title": "Publish the public-safe registry-entry.json for voice-memo-bot",
+          "status": "queued",
+          "tied_to": "CP2-03 registry and 180-app map",
+          "source": "voice-memo-bot/MASTER-TASK-LIST.md (commit 3702a22)",
+          "as_of": "2026-12-04 13:03 ET"
+        },
+        {
+          "id": "VMB-CF-02",
+          "title": "Document the box heartbeat unit and state/LAST_EDGE.json schema (template only)",
+          "status": "queued",
+          "tied_to": "CP2-06 heartbeat v2",
+          "source": "voice-memo-bot/MASTER-TASK-LIST.md (commit 3702a22)",
+          "as_of": "2026-12-04 13:03 ET"
+        },
+        {
+          "id": "VMB-CF-03",
+          "title": "Expose vmb.status summary fields for the hub /app/voice-memo-bot page",
+          "status": "queued",
+          "tied_to": "CT-T2-03 /topology and Durable Object agents",
+          "source": "voice-memo-bot/MASTER-TASK-LIST.md (commit 3702a22)",
+          "as_of": "2026-12-04 13:03 ET"
+        },
+        {
+          "id": "VMB-MN-01",
+          "title": "Mini video packs for memo 159 and up (respect the Mini 5 GB floor)",
+          "status": "blocked-on-Edgar",
+          "tied_to": "CT-T4-01",
+          "source": "voice-memo-bot/MASTER-TASK-LIST.md (commit 3702a22)",
+          "as_of": "2026-12-04 13:03 ET"
+        }
+      ]
+    },
+    "gbotq1": {
+      "current": [
+        {
+          "text": "Set the reopen order for Studio Grok terminals: GbotAR0 lists them, each bot reopens its own in a resumed session or new worktree, nothing is lost, one terminal per folder, at most six writing",
+          "source": "Master Team 3 room, relayed",
+          "as_of": "2026-12-04 ~7 PM ET",
+          "unverified": true
+        }
+      ],
+      "backlog": [
+        {
+          "id": "AM-Q1-01",
+          "title": "Keep a backed-up tail of queued tasks for each active workstream (pool 45 is aspirational; real cap 4-6)",
+          "status": "in-progress",
+          "tied_to": "dispatch/workstreams.json write_cap 6; MTL reapportionment",
+          "source": "GbotAR0/apps/master-task-list/reapportionment.md",
+          "as_of": "2026-12-04 17:36 ET"
+        },
+        {
+          "id": "AM-Q1-02",
+          "title": "Maintain the steal log and SOP-Parallelism / SOP-Sequentialism checks across hosts",
+          "status": "queued",
+          "tied_to": "CT-T2-07 held private apps",
+          "source": "GbotAR0/apps/agent-roster/agents-status.json",
+          "as_of": "2026-12-04 07:29 ET"
+        }
+      ]
+    },
+    "gbots1": {
+      "current": [
+        {
+          "text": "Keeps the Library Page 'Mac Mini & Studio Parallel Jobs' and the live status board current from GbotAR0 relays",
+          "source": "Master Team 3 room description (role), relayed",
+          "as_of": "2026-12-04",
+          "unverified": true
+        }
+      ],
+      "backlog": [
+        {
+          "id": "S1-EDGE-01",
+          "title": "Observe edge control-room heartbeats for studio, mini, air, box (queued until the Worker is deployed)",
+          "status": "queued",
+          "tied_to": "CT-T2-04 four host cards",
+          "source": "GbotAR0/apps/gbot-s1-status-monitor/MASTER-TASK-LIST.md",
+          "as_of": "2026-12-03 21:28 ET"
+        },
+        {
+          "id": "S1-EDGE-02",
+          "title": "Diff src/registry.json against the rhizome .md list of all ~180 apps",
+          "status": "queued",
+          "tied_to": "CT-T2-02 registry bundle",
+          "source": "GbotAR0/apps/gbot-s1-status-monitor/MASTER-TASK-LIST.md",
+          "as_of": "2026-12-03 21:28 ET"
+        },
+        {
+          "id": "S1-EDGE-03",
+          "title": "Report the control room only when the domain is confirmed and all four heartbeats are seen (standing gate)",
+          "status": "blocked-on-Edgar",
+          "tied_to": "CT-T2-05 attach the real domain",
+          "source": "GbotAR0/apps/gbot-s1-status-monitor/MASTER-TASK-LIST.md",
+          "as_of": "2026-12-03 21:28 ET"
+        }
+      ]
+    }
+  }
+}

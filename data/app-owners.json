@@ -1,0 +1,35 @@
+{
+  "schema": "agents-monitor/app-owners@1",
+  "note": "Explicit owner (a roster slug) for apps whose repo is not in agents.json. Apps not listed and without a matching repo stay 'unassigned (unverified)'. Chaucer is a lane of its own: GbotAR0 lists it and does not edit it. withhold_apps: sha256 of app names that may be personal, so the names are not stored here; those apps are left out of the list and counted only. withhold_repo: repo links that stay private.",
+  "apps": {
+    "gbotar0": "gbotar0",
+    "olympus": "gbotar0",
+    "master-task-list": "gbotar0",
+    "gbotar0-status-tracker": "gbotar0",
+    "agng2-box-frontier": "gbotm1",
+    "mistral-agng2": "gbotm1",
+    "agng-mistral": "gbotm1",
+    "bot-master-team-1": "gbotar0",
+    "bot-master-team-2": "gbotar0",
+    "bot-master-team-3": "gbotar0",
+    "bot-master-teams": "gbotar0",
+    "bot-context-memory-bridge": "gbotar0",
+    "bot-antigod-notgod-rhizombics-podcast": "gbotl1",
+    "latest-in-ai-desktop": "gbotl1",
+    "icloud-latest-in-ai": "gbotl1",
+    "fotos-fam-app": "gbotf1",
+    "regex-bot-desktop": "gbotr1",
+    "voice-memo-bot-desktop": "gbotv1",
+    "icloud-voice-memos-canon": "gbotv1",
+    "icloud-voice-transcripts": "gbotv1",
+    "bot-pornotheologist": "gbotx1",
+    "chaucer": "chaucer lane (not a roster bot; GbotAR0 lists it and does not edit it)"
+  },
+  "withhold_apps": [
+    "2f87b5221335f5c69f39b3ad62211b85ec15d4ac87fa960dcbff92929ad70e5f",
+    "6c8978f85021b55fa3c96316178bf2a02327c425e4d4465db5f3ef3e3f14c720"
+  ],
+  "withhold_repo": [
+    "chaucer"
+  ]
+}
