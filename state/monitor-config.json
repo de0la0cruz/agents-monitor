@@ -1,0 +1,27 @@
+{
+  "schema": "agent-conductor/config@1",
+  "note": "hosts.<name>.ollama is the Ollama URL for that computer; null means not wired yet. model null means the first row of `ollama list`. maxWritingWorkstreams caps writing work across every agent and host; read-only, upkeep and watcher helpers do not count. Mini keeps miniFreeGb GB free.",
+  "model": null,
+  "runTimeoutSec": 900,
+  "generateTimeoutSec": 300,
+  "numPredict": 200,
+  "idleLogSec": 600,
+  "fillCooldownSec": 3600,
+  "hosts": {
+    "box": {
+      "ollama": "http://localhost:11434"
+    },
+    "studio": {
+      "ollama": null
+    },
+    "mini": {
+      "ollama": null
+    },
+    "air": {
+      "ollama": null
+    }
+  },
+  "maxWritingWorkstreams": 6,
+  "miniFreeGb": 5,
+  "miniFloor": "Mini keeps 5 GB free; big binaries stay off the Mini and Air, which get a POINTER.md instead."
+}

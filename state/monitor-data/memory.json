@@ -1,0 +1,15 @@
+{
+  "schema": "agent-conductor/memory-view@1",
+  "note": "Tail of memory/events.jsonl (append-only). Full log stays in the state folder.",
+  "generatedAt": "2026-12-05T00:31:37.393Z",
+  "total": 1,
+  "lastRun": null,
+  "events": [
+    {
+      "id": "E-000001",
+      "at": "2026-12-04T19:54:56.284Z",
+      "type": "init",
+      "text": "Agent Conductor 3.1.0 state created. Nothing assigned yet; no heartbeats recorded."
+    }
+  ]
+}
